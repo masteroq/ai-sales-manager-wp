@@ -1,0 +1,2 @@
+- `npm test` is a placeholder that only prints 'no test specified' and exits with an error.
+- Use `npm` for dependencies, since the folder has a `package-lock.json`.
